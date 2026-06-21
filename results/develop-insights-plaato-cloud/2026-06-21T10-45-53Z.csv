@@ -1,0 +1,2 @@
+timestamp,chatbot_name,chatbot_url,entry_type,entry_id,platform,overall_verdict,ui_availability,functional_accuracy,fallback_handling,response_latency,conversation_continuity,conversation_flow,empty_input_handling
+2026-06-21T10-45-53Z,develop-insights-plaato-cloud,https://develop.insights.plaato.cloud/,issue,7,GitHub,FAILED,PASSED,BLOCKED,BLOCKED,BLOCKED,BLOCKED,BLOCKED,BLOCKED
