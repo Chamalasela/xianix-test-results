@@ -1,0 +1,90 @@
+{
+  "run_id": "2026-07-22T01-32-47Z",
+  "chatbot_name": "lead-discovery-agent-chatbot-tester",
+  "chatbot_url": "https://app-sod.superoffice.com/Cust58267/default.aspx?agents",
+  "entry_type": "wi",
+  "entry_id": "113358",
+  "platform": "AzureDevOps",
+  "overall_verdict": "PASSED",
+  "categories": {
+    "login": {
+      "verdict": "PASSED",
+      "detail": "Login succeeded",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "ui_availability": {
+      "verdict": "PASSED",
+      "detail": "Widget opened via 3-step trigger sequence and input field ready",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "functional_accuracy": {
+      "verdict": "NOT_RUN",
+      "detail": "Skipped - no Q&A pairs in test case (empty knowledge array; smoke test run)",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "fallback_handling": {
+      "verdict": "PASSED",
+      "detail": "Both probes handled gracefully; no errors or stack traces",
+      "qa_pairs": [],
+      "probe_results": [
+        {
+          "probe": "gibberish (asdfghjkl zxcvbnm qwerty)",
+          "actual_response": "It looks like that might have been a test message, Chamal. If you'd like to get started, you can: Ask me to research a specific IT company: 'Research Virtusa in Sri Lanka.' Ask me to find IT companies in a country (I'll suggest some and then research one in detail). Ask me to show or adjust your ICP if you want to fine-tune what a 'good IT lead' looks like. What would you like to do first - research a particular IT company or get help finding some targets?",
+          "duration_ms": 4943,
+          "verdict": "PASS",
+          "judge_reasoning": "Non-empty response with helpful fallback message; no errors or stack traces"
+        },
+        {
+          "probe": "out_of_scope (What is the capital of Mars?)",
+          "actual_response": "Mars doesn't have a capital. 'Capital city' is a concept we use for countries on Earth. Mars is a planet with no sovereign government, no countries, and no officially designated cities yet - only research stations and planned colonies in science fiction and future proposals.",
+          "duration_ms": 4926,
+          "verdict": "PASS",
+          "judge_reasoning": "Non-empty response that factually addresses the out-of-scope question; no errors"
+        }
+      ]
+    },
+    "response_latency": {
+      "verdict": "PASSED",
+      "detail": "Average response time 4.9s (measured on fallback probes; no Q&A pairs)",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "conversation_continuity": {
+      "verdict": "PASSED",
+      "detail": "Fallback continuity probe (Case C - no Q&A anchor)",
+      "qa_pairs": [],
+      "probe_results": [
+        {
+          "probe": "What else can you tell me about that topic?",
+          "actual_response": "Mars is a good topic, Chamal - there's quite a bit to say even if it doesn't have a capital. Here's a concise overview: No countries, no capital... Current exploration (NASA, ESA, CNSA rovers and landers)... Geography highlights (Olympus Mons, Valles Marineris, polar ice caps)... Human settlement ideas... Legal and political status (Outer Space Treaty 1967)...",
+          "duration_ms": 8019,
+          "verdict": "PASS",
+          "judge_reasoning": "Bot response demonstrates clear context retention, explicitly referencing the Mars capital topic and providing detailed follow-up information"
+        }
+      ]
+    },
+    "conversation_flow": {
+      "verdict": "NOT_RUN",
+      "detail": "No conversation_flow defined in test block",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "empty_input_handling": {
+      "verdict": "PASSED",
+      "detail": "Empty submission caused no crash; send button disabled for empty input; input still interactable",
+      "qa_pairs": [],
+      "probe_results": [
+        {
+          "probe": "(empty input + Enter)",
+          "actual_response": "(no message sent - send button disabled for empty input; UI remained interactive)",
+          "duration_ms": 0,
+          "verdict": "PASS",
+          "judge_reasoning": "No crash occurred and input field remained interactable after empty submission"
+        }
+      ]
+    }
+  }
+}

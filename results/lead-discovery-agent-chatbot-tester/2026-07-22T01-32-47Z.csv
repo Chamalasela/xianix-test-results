@@ -1,0 +1,2 @@
+timestamp,chatbot_name,chatbot_url,entry_type,entry_id,platform,overall_verdict,ui_availability,functional_accuracy,fallback_handling,response_latency,conversation_continuity,conversation_flow,empty_input_handling
+2026-07-22T01-32-47Z,lead-discovery-agent-chatbot-tester,https://app-sod.superoffice.com/Cust58267/default.aspx?agents,wi,113358,AzureDevOps,PASSED,PASSED,NOT_RUN,PASSED,PASSED,PASSED,NOT_RUN,PASSED
