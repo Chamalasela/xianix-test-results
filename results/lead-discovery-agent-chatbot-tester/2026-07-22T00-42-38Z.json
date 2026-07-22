@@ -1,0 +1,53 @@
+{
+  "run_id": "2026-07-22T00-42-38Z",
+  "chatbot_name": "lead-discovery-agent-chatbot-tester",
+  "chatbot_url": "https://app-sod.superoffice.com/Cust58267/default.aspx?agents",
+  "entry_type": "wi",
+  "entry_id": "113358",
+  "platform": "AzureDevOps",
+  "overall_verdict": "FAILED",
+  "categories": {
+    "login": {
+      "verdict": "BLOCKED",
+      "detail": "Login failed: credentials rejected by SuperOffice login — 'Your login details are not correct, please try again.'",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "ui_availability": {
+      "verdict": "NOT_RUN",
+      "detail": "Login failed — category not executed",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "functional_accuracy": {
+      "verdict": "NOT_RUN",
+      "detail": "Login failed — category not executed",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "fallback_handling": {
+      "verdict": "NOT_RUN",
+      "detail": "Login failed — category not executed",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "response_latency": {
+      "verdict": "NOT_RUN",
+      "detail": "Login failed — category not executed",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "conversation_continuity": {
+      "verdict": "NOT_RUN",
+      "detail": "Login failed — category not executed",
+      "qa_pairs": [],
+      "probe_results": []
+    },
+    "empty_input_handling": {
+      "verdict": "NOT_RUN",
+      "detail": "Login failed — category not executed",
+      "qa_pairs": [],
+      "probe_results": []
+    }
+  }
+}

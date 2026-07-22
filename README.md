@@ -31,3 +31,31 @@ xychart-beta
 ```
 
 ---
+
+## lead-discovery-agent-chatbot-tester
+
+**Last tested:** 2026-07-22 | **Runs in window:** 1
+
+### Category Accuracy (last 10 runs)
+
+| Category | Accuracy | Passed/Total |
+|---|---|---|
+| UI Availability | N/A | 0/0 |
+| Functional Accuracy | N/A | 0/0 |
+| Fallback Handling | N/A | 0/0 |
+| Response Latency | N/A | 0/0 |
+| Conversation Continuity | N/A | 0/0 |
+| Conversation Flow | N/A | 0/0 |
+| Empty Input Handling | N/A | 0/0 |
+
+### Accuracy Chart
+
+```mermaid
+xychart-beta
+    title "lead-discovery-agent-chatbot-tester — Category Accuracy (last 10 runs)"
+    x-axis ["UI Avail", "Functional", "Fallback", "Latency", "Continuity", "Flow", "Empty Input"]
+    y-axis "Pass Rate %" 0 --> 100
+    bar [0, 0, 0, 0, 0, 0, 0]
+```
+
+---
